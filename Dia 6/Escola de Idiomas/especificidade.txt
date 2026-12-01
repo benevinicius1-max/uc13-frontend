@@ -1,0 +1,9 @@
+Placar (ID – classe – elemento):
+#cursos a: 1–0–1
+.matricula: 0–1–0
+a.botao: 0–1–1
+Correção: #cursos a.matricula: 1–1–1
+
+O link ficava azul porque a regra com ID tinha maior especificidade.
+A nova regra combina o ID, a classe e o elemento, vencendo as demais.
+Assim, o link fica verde sem usar !important.

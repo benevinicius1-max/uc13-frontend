@@ -1,0 +1,5 @@
+1. colour não existe em CSS; o correto é color.
+2. Faltava ponto e vírgula depois de sans-serif, invalidando as declarações.
+3. .header procura uma classe; header seleciona a tag existente.
+4. #cardapio p (1–0–1) vence .prato-do-dia (0–1–0); #cardapio .prato-do-dia (1–1–0) resolve.
+5. --cor-destaque não estava declarada; foi adicionada ao :root.
