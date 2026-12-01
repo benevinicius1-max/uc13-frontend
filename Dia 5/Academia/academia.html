@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia PowerFit</title>
+</head>
+<body>
+    <h1>Academia PowerFit</h1>
+    <h2>Ficha de matrícula</h2>
+
+    <form action="academia.html" method="get">
+
+        <label for="nome">Nome completo:</label>
+        <input type="text" id="nome" name="nome" minlength="5" required>
+
+        <br><br>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <br><br>
+
+        <label for="nascimento">Data de nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+
+        <br><br>
+
+        <fieldset>
+            <legend>Escolha o plano</legend>
+
+            <input type="radio" id="mensal" name="plano" value="mensal" required>
+            <label for="mensal">Mensal</label>
+
+            <input type="radio" id="trimestral" name="plano" value="trimestral">
+            <label for="trimestral">Trimestral</label>
+
+            <input type="radio" id="anual" name="plano" value="anual">
+            <label for="anual">Anual</label>
+        </fieldset>
+
+        <br>
+
+        <input type="checkbox" id="declaracao" name="declaracao" required>
+        <label for="declaracao">Declaro estar apto à atividade física</label>
+
+        <br><br>
+
+        <button type="submit">Fazer matrícula</button>
+
+    </form>
+</body>
+</html>
