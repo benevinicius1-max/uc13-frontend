@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section, footer {
+    padding: 24px 0;
+}
+
+header, footer {
+    background: #16365b;
+    color: white;
+    padding: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+header a, footer a {
+    color: white;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+main section {
+    padding: 24px 16px;
+}
+
+.hero {
+    background: #e0ebf8;
+}
+
+#programacao ul, #palestrantes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+#palestrantes h2 {
+    flex: 1 1 100%;
+}
+
+#programacao li, #palestrantes article {
+    flex: 1 1 220px;
+    padding: 16px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    list-style: none;
+}
+
+footer div {
+    flex: 1 1 200px;
+}

@@ -1,0 +1,4 @@
+1. Sem border-box, padding e borda aumentam a largura dos cartões.
+2. A largura fixa de 1200px ultrapassa a tela; use max-width.
+3. Sem flex-wrap, os pratos não quebram linha; use flex-wrap e flex flexível.
+4. A imagem fixa de 500px ultrapassa o cartão; use width: 100% e height: auto.
