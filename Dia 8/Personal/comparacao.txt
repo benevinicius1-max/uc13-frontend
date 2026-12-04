@@ -1,0 +1,2 @@
+Aula 7: 19 linhas físicas. Aula 8: 7 linhas físicas.
+O grid e a ordem ficaram mais fáceis; adaptar a identidade aos componentes exige conhecer as classes e variáveis do Bootstrap.

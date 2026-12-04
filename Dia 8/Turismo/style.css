@@ -1,0 +1,7 @@
+:root { --cor-primaria: #245b45; --cor-fundo: #f8fafc; --cor-texto: #1f2937; }
+body { background-color: var(--cor-fundo); color: var(--cor-texto); }
+.navbar, footer { background-color: var(--cor-primaria); color: white; }
+.navbar .nav-link, footer a { color: white; }
+h1, h2 { color: var(--cor-primaria); }
+.btn-primary { --bs-btn-bg: var(--cor-primaria); --bs-btn-border-color: var(--cor-primaria); }
+

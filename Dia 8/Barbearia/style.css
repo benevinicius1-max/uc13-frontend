@@ -1,0 +1,5 @@
+:root { --cor-fundo: #111111; --cor-texto: #f5f5f5; --cor-dourado: #d4a017; }
+body, .navbar, .card { background-color: var(--cor-fundo); color: var(--cor-texto); }
+h1,h2,h3 { color: var(--cor-dourado); }
+.card { border-color: var(--cor-dourado); }
+.btn-warning { --bs-btn-bg: var(--cor-dourado); --bs-btn-border-color: var(--cor-dourado); }

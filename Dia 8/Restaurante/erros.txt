@@ -1,0 +1,5 @@
+1. CSS próprio antes do Bootstrap: inverter a ordem.
+2. data-bs-target não coincide com o id: usar o mesmo identificador.
+3. Falta o JavaScript bundle: incluir no fim do body.
+4. Colunas sem row: envolver em uma row.
+5. Quatro col-md-4 somam 16: usar col-md-3 para quatro pratos na mesma linha (interpretação da grade pretendida).

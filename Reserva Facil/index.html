@@ -11,219 +11,286 @@
       content="Reserve salas de estudo em segundos, sem planilha e sem fila no balcão."
     />
     <title>ReservaFácil — Reserva de salas de estudo</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+
+<link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header>
-      <div class="container">
-        <p>ReservaFácil</p>
-        <nav>
-          <ul>
-            <li><a href="#funcionalidades">Funcionalidades</a></li>
-            <li><a href="#demonstracao">Demonstração</a></li>
-            <li><a href="#contato">Contato</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <!-- SEÇÃO: HERO -->
-      <section id="hero">
+    <nav class="navbar navbar-expand-md navbar-dark">
         <div class="container">
-          <div class="hero-texto">
-            <h1>ReservaFácil</h1>
+            <a class="navbar-brand" href="#hero">ReservaFácil</a>
 
-            <p>
-              Reserve salas de estudo em segundos,
-              <strong>sem planilha</strong> e
-              <em>sem fila no balcão.</em>
-            </p>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu-principal"
+                aria-controls="menu-principal"
+                aria-expanded="false"
+                aria-label="Abrir o menu">
 
-            <a href="#funcionalidades" class="cta">Saiba mais</a>
-          </div>
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-          <div class="hero-imagem">
-            <img
-              src="img/tela-agenda.jpeg"
-              alt="Agenda do sistema ReservaFácil"
-              width="800"
-              height="500"
-            />
-          </div>
+            <div class="collapse navbar-collapse" id="menu-principal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#funcionalidades">Funcionalidades</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#demonstracao">Demonstração</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </section>
+    </nav>
+</header>
+    <main>
+     <!-- SEÇÃO: HERO -->
+<section id="hero" class="py-5">
+    <div class="container">
+        <div class="row align-items-center g-4">
+            <div class="col-12 col-md-6">
+                <h1>ReservaFácil</h1>
+
+                <p class="lead">
+                    Reserve salas de estudo em segundos,
+                    <strong>sem planilha</strong> e
+                    <em>sem fila no balcão</em>.
+                </p>
+
+                <a href="#funcionalidades" class="btn btn-primary btn-lg cta">
+                    Saiba mais
+                </a>
+
+                <a href="#demonstracao" class="btn btn-outline-dark btn-lg">
+                    Ver as telas
+                </a>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <img src="img/tela-agenda.jpeg"
+                    alt="Agenda do sistema ReservaFácil"
+                    width="800"
+                    height="500"
+                    class="img-fluid rounded-4">
+            </div>
+        </div>
+    </div>
+</section>
 
       <!-- SEÇÃO: FUNCIONALIDADES -->
-      <section id="funcionalidades">
-        <div class="container">
-          <h2>Funcionalidades</h2>
+<section id="funcionalidades" class="py-5">
+    <div class="container">
+        <h2 class="mb-4">Funcionalidades</h2>
 
-          <ul>
-            <li>
-              <strong>Agenda em tempo real:</strong>
-              veja quais salas estão disponíveis em cada horário.
-            </li>
+        <div class="row g-4">
 
-            <li>
-              <strong>Reserva em dois cliques:</strong>
-              escolha a sala , horario e pronto
-            </li>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Agenda em tempo real
+                            <span class="badge text-bg-warning">Popular</span>
+                        </h3>
+                        <p class="card-text">
+                            Veja quais salas estão livres em cada horário.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-            <li>
-              <strong>Lembretes por e-mail:</strong>
-              um aviso antes de a sua reserva começar.
-            </li>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Reserva em dois cliques</h3>
+                        <p class="card-text">
+                            Escolha a sala, o horário e pronto.
+                        </p>
+                    </div>
+                </div>
+            </div>
 
-            <li>
-              <strong>Cancelamento fácil:</strong>
-              desistiu? Libere a sala para outra pessoa.
-            </li>
-          </ul>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Lembretes por e-mail</h3>
+                        <p class="card-text">
+                            Um aviso antes de a sua reserva começar.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Cancelamento fácil</h3>
+                        <p class="card-text">
+                            Desistiu? Libere a sala para outra pessoa.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">
+                            Histórico de reservas
+                            <span class="badge text-bg-success">Novo</span>
+                        </h3>
+                        <p class="card-text">
+                            Consulte todas as suas reservas anteriores.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Consulta de salas</h3>
+                        <p class="card-text">
+                            Confira a capacidade e a disponibilidade de cada sala.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
         </div>
-      </section>
+    </div>
+</section>
 
-      <!-- SEÇÃO: DEMONSTRAÇÃO -->
-      <section id="demonstracao">
-        <div class="container">
-          <h2>Demonstração</h2>
+     <!-- SEÇÃO: CONTATO -->
+<section id="contato" class="py-5">
+    <div class="container">
+        <h2 class="mb-4">Contato</h2>
 
-          <div class="galeria">
-            <img
-              src="img/tela-agenda.jpeg"
-              alt="Agenda do dia com as salas reservadas destacadas em roxo"
-              width="800"
-              height="500"
-            />
-
-            <img
-              src="img/tela-salas.jpeg"
-              alt="Lista de salas com a capacidade e a situação de cada uma"
-              width="800"
-              height="500"
-            />
-
-            <img
-              src="img/tela-reservas.jpeg"
-              alt="Lista das reservas do usuário, cada uma com o botão Cancelar"
-              width="800"
-              height="500"
-            />
-          </div>
-        </div>
-      </section>
-
-      <!-- SEÇÃO: CONTATO -->
-      <section id="contato">
-        <div class="container">
-          <h2>Contato</h2>
-
-          <p>
+        <p>
             Quer usar o ReservaFácil na sua escola ou biblioteca?
             Mande uma mensagem.
-          </p>
+        </p>
 
-          <form method="get">
-            <div>
-              <label for="nome">Nome completo</label>
-              <input
-                type="text"
-                id="nome"
-                name="nome"
-                required
-                minlength="3"
-                autocomplete="name"
-              />
-            </div>
-
-            <div>
-              <label for="email">E-mail</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                required
-                autocomplete="email"
-                placeholder="voce@exemplo.com"
-              />
-            </div>
-
-            <div>
-              <label for="telefone">Telefone</label>
-              <input
-                type="tel"
-                id="telefone"
-                name="telefone"
-                pattern="\(\d{2}\) \d{4,5}-\d{4}"
-                autocomplete="tel"
-                placeholder="(31) 99999-9999"
-              />
-            </div>
-
-            <div>
-              <label for="assunto">Assunto</label>
-
-              <select id="assunto" name="assunto" required>
-                <option value="">Escolha um assunto</option>
-                <option value="demonstracao">
-                  Solicitar demonstração
-                </option>
-                <option value="suporte">Suporte técnico</option>
-                <option value="parceria">Parceria</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="mensagem">Mensagem</label>
-              <textarea
-                id="mensagem"
-                name="mensagem"
-                rows="5"
-                required
-                minlength="20"
-              ></textarea>
-            </div>
-
-            <div class="termos">
-              <input
-                type="checkbox"
-                id="termos"
-                name="termos"
-                required
-              />
-              <label for="termos">Aceito os termos de uso</label>
-            </div>
-
-            <button type="submit">Enviar mensagem</button>
-          </form>
+        <div class="alert alert-info" role="alert">
+            Preencha o formulário abaixo para entrar em contato.
         </div>
-      </section>
+
+        <form method="get">
+
+            <div class="mb-3">
+                <label for="nome" class="form-label">Nome completo</label>
+                <input type="text" class="form-control"
+                    id="nome" name="nome"
+                    required minlength="3" autocomplete="name">
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label for="email" class="form-label">E-mail</label>
+                    <input type="email" class="form-control"
+                        id="email" name="email"
+                        required autocomplete="email"
+                        placeholder="voce@exemplo.com">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="telefone" class="form-label">Telefone</label>
+                    <input type="tel" class="form-control"
+                        id="telefone" name="telefone"
+                        pattern="\(\d{2}\) \d{4,5}-\d{4}"
+                        autocomplete="tel"
+                        placeholder="(31) 99999-9999">
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <label for="assunto" class="form-label">Assunto</label>
+
+                <select class="form-select"
+                    id="assunto" name="assunto" required>
+
+                    <option value="">Escolha um assunto</option>
+                    <option value="demonstracao">Solicitar demonstração</option>
+                    <option value="suporte">Suporte técnico</option>
+                    <option value="parceria">Parceria</option>
+
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label for="mensagem" class="form-label">Mensagem</label>
+
+                <textarea class="form-control"
+                    id="mensagem" name="mensagem"
+                    rows="5" required minlength="20"></textarea>
+            </div>
+
+            <div class="form-check mb-3">
+                <input type="checkbox" class="form-check-input"
+                    id="termos" name="termos" required>
+
+                <label for="termos" class="form-check-label">
+                    Aceito os termos de uso
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Enviar mensagem
+            </button>
+
+        </form>
+    </div>
+</section>
     </main>
 
-    <footer>
-      <div class="container">
-        <div class="coluna">
-          <h3>ReservaFácil</h3>
-          <p>Reserva de salas de estudo.</p>
-        </div>
+    <footer class="py-4">
+    <div class="container">
+        <div class="row g-4">
 
-        <div class="coluna">
-          <h3>Navegação</h3>
-          <ul>
-            <li><a href="#funcionalidades">Funcionalidades</a></li>
-            <li><a href="#demonstracao">Demonstração</a></li>
-            <li><a href="#contato">Contato</a></li>
-          </ul>
-        </div>
+            <div class="col-12 col-md-4">
+                <h3 class="h5">ReservaFácil</h3>
+                <p>Reserva de salas de estudo.</p>
+            </div>
 
-        <div class="coluna">
-          <h3>Desenvolvimento</h3>
-          <p>
-            Desenvolvido pelo Grupo Exemplo — UC 13, SENAC Minas
-            Gerais, 2026
-          </p>
+            <div class="col-12 col-md-4">
+                <h3 class="h5">Navegação</h3>
+
+                <ul class="list-unstyled">
+                    <li>
+                        <a href="#funcionalidades">Funcionalidades</a>
+                    </li>
+                    <li>
+                        <a href="#demonstracao">Demonstração</a>
+                    </li>
+                    <li>
+                        <a href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <h3 class="h5">Desenvolvimento</h3>
+
+                <p>
+                    Desenvolvido pelo Grupo Exemplo —
+                    UC 13, SENAC Minas Gerais, 2026
+                </p>
+            </div>
+
         </div>
-      </div>
-    </footer>
+    </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
   </body>
 </html>

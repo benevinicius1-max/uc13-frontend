@@ -1,0 +1,1 @@
+Verificar no DevTools: 375, 768 e 1280 px; menu abre e fecha; grade 1/2/3; Network 200 e Console sem erros. Teste no navegador pendente.
